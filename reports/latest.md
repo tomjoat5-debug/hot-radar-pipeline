@@ -1,67 +1,67 @@
-# 热点雷达日报（2026-11-29T08:21:42.318789+00:00）
+# 热点雷达日报（2026-11-30T09:30:49.698276+00:00）
 
 ## 本次运行
 - 数据源：20 个，成功 19 个，失败 1 个
-- 热榜：抓到 232 条，去重 0 条，丢弃 0 条，入库 232 条
+- 热榜：抓到 212 条，去重 0 条，丢弃 0 条，入库 212 条
 - AI 区：抓到 95 条，去重 0 条，丢弃 0 条，入库 95 条
 - 失败的源（已保留上次快照）：
   - douyin: douyin: HTTP Error 429: Too Many Requests
 
 ## 今日新增话题
-- [《黑神话：悟空》制作人冯骥发 8000 字长文谈“后 AI 时代”：如果有一天没有任何工作需要人了，人该怎么办？](https://www.ithome.com/1/033/927.htm)
-- [《黑神话：悟空》制作人冯骥：AI 正在改写一条数百年未变的硬边界，智力首次脱离肉身变资本要素](https://www.ithome.com/1/033/986.htm)
-- [鱼塘捞上来的鱼，做一幅鱼拓，体验非遗传统文化，也祝刷到这条视频的朋友们年年有鱼～](https://www.bilibili.com/video/BV1sH1MzFEeX)
-- [马上评｜中国汽车行业到底需要什么样的“快”](https://www.thepaper.cn/newsDetail_forward_34582821)
-- [马上测｜新规实施后电信、移动、联通、广电开机广告没了，仍有电信用户开机不能全屏直播](https://www.thepaper.cn/newsDetail_forward_34584706)
-- [饥饿站台](https://www.bilibili.com/video/BV1ev14zAEG1)
-- [《顶蜂作案》](https://www.bilibili.com/video/BV1BE1pztEjd)
-- [韩国女主播直播突遇意外，手中苹果 iPhone Duo 刚展开就当场爆屏](https://www.ithome.com/1/034/040.htm)
-- [韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？](https://www.zhihu.com/question/2107896674739810680)
-- [青稚被球踢了](https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%A2%AB%E7%90%83%E8%B8%A2%E4%BA%86)
-- [霍启刚首次公开追求郭晶晶全过程](https://www.toutiao.com/trending/7711589709977731635/)
-- [雷军回应初代小米用户催更 18 标准版：非常感动，仿佛回到了 15 年前小米手机刚刚发布](https://www.ithome.com/1/034/017.htm)
-- [陕西兴平一民办小学“卖惨骗捐”：4人被逮捕，5人被立案审查](https://www.thepaper.cn/newsDetail_forward_34584209)
-- [陈丹青对谈刘擎：荒于抵达，精于热爱｜【bilibili课堂7周年特辑-夜航船】](https://www.bilibili.com/video/BV1BR1uzxE2C)
-- [长得帅就要被网爆么?](https://www.bilibili.com/video/BV11AyUz6E6h)
+- [鸿蒙一亿感恩有礼活动被不法分子盯上，博主曝光“积分兑华为手机手表”骗局](https://www.ithome.com/1/034/365.htm)
+- [马伯庸遭遇瓶颈期，但《两京十五日》口碑分化不能怪他](https://www.thepaper.cn/newsDetail_forward_34578218)
+- [马伯庸正被影视圈透支使用](https://www.baidu.com/s?wd=%E9%A9%AC%E4%BC%AF%E5%BA%B8%E6%AD%A3%E8%A2%AB%E5%BD%B1%E8%A7%86%E5%9C%88%E9%80%8F%E6%94%AF%E4%BD%BF%E7%94%A8)
+- [韩国警方调查已故“满分学霸”涉嫌AI作弊案](https://www.thepaper.cn/newsDetail_forward_34589352)
+- [韩国“满分状元”作弊全过程曝光：微型摄像头拍题、生成式 AI 解题，衣服上还有微型显示屏看答案](https://www.ithome.com/1/034/385.htm)
+- [韩国媳妇李西瓜偷喝公公酿的酒](https://www.kuaishou.com/short-video/3xmtcmyfy6u3uie)
+- [韩国主播展开iPhoneDuo时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？](https://www.zhihu.com/question/2110293899809920117)
+- [霍家三“儿媳”3种国籍](https://www.toutiao.com/trending/7712716904565260351/)
+- [霍启山晒与娜然合影官宣恋情，对此你有哪些想说的？](https://www.zhihu.com/question/2110108915320841136)
+- [《阿美婚礼复盘》哈哈哈哈](https://www.bilibili.com/video/BV1Ge1Vz4ERG)
+- [阿斯麦 CEO 提出对华出售老一代设备保代差延缓中国自研，这一逻辑站得住脚吗？](https://www.zhihu.com/question/2110045059974426625)
+- [长崎核爆资料馆启动把南京大屠杀改称「南京事件」，如何看待这一举动？](https://www.zhihu.com/question/2110050858050311311)
+- [金正恩观摩示威飞行 女儿金主爱随行](https://www.toutiao.com/trending/7713775768740725275/)
+- [金正恩将访华](https://www.kuaishou.com/short-video/3xitueyb538tpe6)
+- [金正恩为何短期内再次访华](https://www.kuaishou.com/short-video/3xpxbdy4pe486fc)
 
 ## 跨平台热议
-- 本次没有跨平台同题（或热榜源失败，见刷新日志）。
+- 朝左边睡觉影响心脏系谣言（2 个平台：baidu,kuaishou，最高热度 —）
 
 ## 各平台条数
-- kuaishou：30 条
 - douyin：30 条
 - bilibili：30 条
-- baidu：30 条
 - 36kr：30 条
 - zhihu：20 条
 - xiaohongshu：20 条
 - weibo：20 条
 - toutiao：20 条
 - thepaper：20 条
+- kuaishou：20 条
+- baidu：20 条
 - ithome：12 条
 
 ## AI 趋势模型 Top 10
-- [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)（trendingScore 804，image-text-to-text | likes 6644 | downloads 177012）
-- [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF)（trendingScore 715，image-text-to-text | likes 1700 | downloads 3621301）
-- [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)（trendingScore 623，text-generation | likes 756 | downloads 473980）
-- [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3)（trendingScore 536， | likes 1465 | downloads 759937）
-- [inworld/voice-isolator](https://huggingface.co/inworld/voice-isolator)（trendingScore 365，audio-to-audio | likes 1056 | downloads 22810）
-- [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5)（trendingScore 336，image-to-video | likes 13876 | downloads 3088512）
-- [llamaindex/OCRia-nano-1](https://huggingface.co/llamaindex/OCRia-nano-1)（trendingScore 293，image-to-text | likes 417 | downloads 9982）
-- [ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF)（trendingScore 287，text-generation | likes 374 | downloads 97896）
-- [nvidia/Nemotron-Labs-Image-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B)（trendingScore 277，text-to-image | likes 397 | downloads 2042）
-- [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0)（trendingScore 241，image-to-image | likes 306 | downloads 974）
+- [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)（trendingScore 1232，image-text-to-text | likes 6814 | downloads 211843）
+- [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)（trendingScore 733，text-generation | likes 902 | downloads 554366）
+- [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF)（trendingScore 553，image-text-to-text | likes 1767 | downloads 3926671）
+- [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3)（trendingScore 514， | likes 1538 | downloads 888085）
+- [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0)（trendingScore 346，image-to-image | likes 440 | downloads 1744）
+- [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5)（trendingScore 338，image-to-video | likes 14005 | downloads 3063511）
+- [ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF)（trendingScore 323，text-generation | likes 434 | downloads 139677）
+- [llamaindex/OCRia-nano-1](https://huggingface.co/llamaindex/OCRia-nano-1)（trendingScore 316，image-to-text | likes 467 | downloads 12632）
+- [nvidia/Nemotron-Labs-Image-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B)（trendingScore 154，text-to-image | likes 461 | downloads 2331）
+- [inworld/voice-isolator](https://huggingface.co/inworld/voice-isolator)（trendingScore 134，audio-to-audio | likes 1091 | downloads 25148）
 
 ## 最新论文
-- [Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning](https://arxiv.org/abs/2611.34942v1)（arXiv，2026-11-25T18:59:57Z）
-- [Tokenisation is not in APX](https://arxiv.org/abs/2611.34938v1)（arXiv，2026-11-25T18:59:38Z）
-- [Can image generation help visual reasoning? An empirical study](https://arxiv.org/abs/2611.34935v1)（arXiv，2026-11-25T18:59:31Z）
-- [Attack Policy Selection can Mislead Monitor Evaluators](https://arxiv.org/abs/2611.34934v1)（arXiv，2026-11-25T18:59:28Z）
-- [Diverse Alternative Reasoning Traces for Hard Math Problems](https://arxiv.org/abs/2611.34928v1)（arXiv，2026-11-25T18:59:11Z）
-- [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923v1)（arXiv，2026-11-25T18:58:53Z）
-- [$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents](https://arxiv.org/abs/2611.34920v1)（arXiv，2026-11-25T18:58:42Z）
-- [Enhancing Maritime Domain Awareness using Latent Space Representations](https://arxiv.org/abs/2611.34899v1)（arXiv，2026-11-25T18:51:36Z）
-- [LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing](https://huggingface.co/papers/2611.33885)（Hugging Face Daily Papers，2026-11-25T00:00:00.000Z）
-- [Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning](https://huggingface.co/papers/2611.30025)（Hugging Face Daily Papers，2026-11-23T00:00:00.000Z）
+- [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://arxiv.org/abs/2611.37957v1)（arXiv，2026-11-27T18:59:57Z）
+- [Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](https://arxiv.org/abs/2611.37955v1)（arXiv，2026-11-27T18:59:52Z）
+- [Local Matters: Calibration Requirements in Online Conformal Forecasting](https://arxiv.org/abs/2611.37953v1)（arXiv，2026-11-27T18:59:45Z）
+- [Native Position Reindexing for Sparse Attention](https://arxiv.org/abs/2611.37952v1)（arXiv，2026-11-27T18:59:26Z）
+- [CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](https://arxiv.org/abs/2611.37948v1)（arXiv，2026-11-27T18:59:03Z）
+- [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](https://arxiv.org/abs/2611.37942v1)（arXiv，2026-11-27T18:58:10Z）
+- [COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](https://arxiv.org/abs/2611.37941v1)（arXiv，2026-11-27T18:58:09Z）
+- [Bench the Weights: Can AI Agents Debug Neural Networks?](https://arxiv.org/abs/2611.37936v1)（arXiv，2026-11-27T18:57:10Z）
+- [G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning](https://huggingface.co/papers/2611.36935)（Hugging Face Daily Papers，2026-11-27T00:00:00.000Z）
+- [ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?](https://huggingface.co/papers/2611.36565)（Hugging Face Daily Papers，2026-11-26T00:00:00.000Z）
 
 _数据来源见 docs/SOURCES.md；失败源保留上次快照，报告不编数据。_
