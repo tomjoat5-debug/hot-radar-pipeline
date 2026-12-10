@@ -1,34 +1,38 @@
-# 热点雷达日报（2026-12-09T12:23:30.974569+00:00）
+# 热点雷达日报（2026-12-10T15:06:27.657268+00:00）
 
 ## 本次运行
-- 数据源：20 个，成功 20 个，失败 0 个
+- 数据源：20 个，成功 19 个，失败 1 个
 - 热榜：抓到 232 条，去重 0 条，丢弃 0 条，入库 232 条
-- AI 区：抓到 95 条，去重 0 条，丢弃 0 条，入库 95 条
+- AI 区：抓到 85 条，去重 0 条，丢弃 0 条，入库 85 条
+- 失败的源（已保留上次快照）：
+  - github-search: github-search: HTTP Error 403: rate limit exceeded
 
 ## 今日新增话题
-- [「默达生物」A2轮获超8000万元融资，口服LDH抑制剂预计2027年启动临床｜36氪首发](https://36kr.com/p/4103482587498243?f=rss)
-- [黑龙江冰雪运动超级联赛将开赛](https://www.kuaishou.com/short-video/3xmefaruhbnrqqe)
-- [魅族魅蓝 30 新机发布：6.56 英寸高刷屏、Helio G99 处理器，首发 899 元](https://www.ithome.com/1/038/894.htm)
-- [魅族京东自营旗舰店客服确认，魅蓝 30 新机未搭载 Flyme 系统](https://www.ithome.com/1/038/921.htm)
-- [马航MH370可能坠落地](https://s.weibo.com/weibo?q=%E9%A9%AC%E8%88%AAMH370%E5%8F%AF%E8%83%BD%E5%9D%A0%E8%90%BD%E5%9C%B0)
-- [马上评｜揪出泄密者，守护举报人应有的安全感](https://www.thepaper.cn/newsDetail_forward_34658877)
-- ["顶级的扮猪吃老虎"](https://www.bilibili.com/video/BV1KikCzdEk1)
-- [雷军晒小米 18 标准版徕卡 2 亿大底潜望长焦镜头模组，称长焦影像迎来史诗级加强](https://www.ithome.com/1/039/174.htm)
-- [陆续到账！四大行将发现金红包](https://www.baidu.com/s?wd=%E9%99%86%E7%BB%AD%E5%88%B0%E8%B4%A6%EF%BC%81%E5%9B%9B%E5%A4%A7%E8%A1%8C%E5%B0%86%E5%8F%91%E7%8E%B0%E9%87%91%E7%BA%A2%E5%8C%85)
-- [金银油集体上涨](https://www.toutiao.com/trending/7717209133703561779/)
-- [重庆“虎”罗蔺被双开](https://www.toutiao.com/trending/7717243431008865846/)
-- [释疑｜梁杰财身亡同日，同一地铁线再酿命案，纽约治安有多差？](https://www.thepaper.cn/newsDetail_forward_34654852)
-- [酷狗音乐 22 周年 · 鸿蒙特别版正式发布：玻璃设计、全景声 3.0，适配华为折叠屏手机](https://www.ithome.com/1/038/905.htm)
-- [《酒鬼女神的酒诡》主题曲「DEMON'S SHOT」百万级录音棚试听](https://www.bilibili.com/video/BV1AakqzNEGy)
-- [邵永灵谈美国为何不敢制裁中国](https://www.toutiao.com/trending/7717243604661440036/)
+- [龙龙历险记遇到女版龙龙了](https://www.douyin.com/search/%E9%BE%99%E9%BE%99%E5%8E%86%E9%99%A9%E8%AE%B0%E9%81%87%E5%88%B0%E5%A5%B3%E7%89%88%E9%BE%99%E9%BE%99%E4%BA%86?type=general)
+- [黄婷婷 满头白发很酷](https://s.weibo.com/weibo?q=%E9%BB%84%E5%A9%B7%E5%A9%B7%20%E6%BB%A1%E5%A4%B4%E7%99%BD%E5%8F%91%E5%BE%88%E9%85%B7)
+- [鸣潮的全新机甲！你到底藏着什么底牌！【水无月菌】](https://www.bilibili.com/video/BV1tgCqzVEuo)
+- [鳄鱼缅北大结局](https://www.bilibili.com/video/BV1e7CBz4Emq)
+- [鲸鸿动能《意图经营》报告发布，营销迈入新阶段](https://36kr.com/newsflashes/4106362603357696?f=rss)
+- [高中学龄人口2029年达峰](https://www.baidu.com/s?wd=%E9%AB%98%E4%B8%AD%E5%AD%A6%E9%BE%84%E4%BA%BA%E5%8F%A32029%E5%B9%B4%E8%BE%BE%E5%B3%B0)
+- [马尔代夫进入国家灾害状态](https://www.kuaishou.com/short-video/3x7agbuz3wmqvrw)
+- [马天宇看到热搜并不知道你们怎么了](https://s.weibo.com/weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%9C%8B%E5%88%B0%E7%83%AD%E6%90%9C%E5%B9%B6%E4%B8%8D%E7%9F%A5%E9%81%93%E4%BD%A0%E4%BB%AC%E6%80%8E%E4%B9%88%E4%BA%86)
+- [马上评｜谷建芬维权：AI翻唱走红，不能伤害作曲家](https://www.thepaper.cn/newsDetail_forward_34666316)
+- [马上评丨课堂上演师生互扇，管纪律的边界在哪里](https://www.thepaper.cn/newsDetail_forward_34666769)
+- [霸座称养128人女子系无业人员 已被拘](https://www.baidu.com/s?wd=%E9%9C%B8%E5%BA%A7%E7%A7%B0%E5%85%BB128%E4%BA%BA%E5%A5%B3%E5%AD%90%E7%B3%BB%E6%97%A0%E4%B8%9A%E4%BA%BA%E5%91%98%20%E5%B7%B2%E8%A2%AB%E6%8B%98)
+- [《雄狮少年》制作方易动文化被法院列为被执行人，到底是怎么回事？](https://www.zhihu.com/question/2107566929963659283)
+- [陈幸同vs孙颖莎](https://s.weibo.com/weibo?q=%E9%99%88%E5%B9%B8%E5%90%8Cvs%E5%AD%99%E9%A2%96%E8%8E%8E)
+- [金杯电工：子公司中标约32亿元电磁线采购项目](https://36kr.com/newsflashes/4106391041050112?f=rss)
+- [都说辣是痛觉，为什么还有那么多人喜欢吃辣？](https://www.zhihu.com/question/2106039367726784778)
 
 ## 跨平台热议
-- 中纪委连打三“虎”（3 个平台：baidu,toutiao,kuaishou，最高热度 —）
-- “22亿巨贪”杨有林被执行死刑（2 个平台：toutiao,kuaishou，最高热度 —）
-- 云初令开播（2 个平台：weibo,douyin，最高热度 —）
-- 元旦可以请4休9（2 个平台：weibo,kuaishou，最高热度 —）
-- 多家机构发声：A股筑底基本完成（2 个平台：baidu,toutiao，最高热度 —）
-- 涉案金额超22亿 杨有林被执行死刑（2 个平台：baidu,thepaper，最高热度 —）
+- 中央定调明年继续“国补”（3 个平台：baidu,toutiao,ithome，最高热度 —）
+- 中央定调生育政策（3 个平台：weibo,baidu,toutiao，最高热度 —）
+- 网传“家电国补告急”不实（3 个平台：baidu,douyin,toutiao，最高热度 —）
+- 适当提高退休人员基本养老金（3 个平台：weibo,baidu,toutiao，最高热度 —）
+- 中央经济工作会议再提降准降息（2 个平台：baidu,toutiao，最高热度 —）
+- 中央经济工作会议在北京举行（2 个平台：baidu,kuaishou，最高热度 —）
+- 孙颖莎4比3陈幸同（2 个平台：weibo,baidu，最高热度 —）
+- 小米18起售价5499元（2 个平台：baidu,toutiao，最高热度 —）
 
 ## 各平台条数
 - bilibili：30 条
@@ -44,27 +48,27 @@
 - ithome：12 条
 
 ## AI 趋势模型 Top 10
-- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（trendingScore 6064，image-text-to-text | likes 7263 | downloads 185717）
-- [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)（trendingScore 2375，image-text-to-text | likes 2838 | downloads 19657794）
-- [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)（trendingScore 1075，text-generation | likes 2802 | downloads 35188）
-- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)（trendingScore 853，image-text-to-text | likes 1154 | downloads 1597387）
-- [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)（trendingScore 506，image-text-to-text | likes 2897 | downloads 33180）
-- [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)（trendingScore 452，automatic-speech-recognition | likes 573 | downloads 10709）
-- [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)（trendingScore 376，image-text-to-text | likes 4178 | downloads 399778）
-- [google/medgemma-2-E4B-it](https://huggingface.co/google/medgemma-2-E4B-it)（trendingScore 272，any-to-any | likes 543 | downloads 8424）
-- [black-forest-labs/flung-8b](https://huggingface.co/black-forest-labs/flung-8b)（trendingScore 271，text-generation | likes 427 | downloads 3656）
-- [GensPI/Vidu-S3](https://huggingface.co/GensPI/Vidu-S3)（trendingScore 264，image-to-video | likes 385 | downloads 0）
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（trendingScore 6315，image-text-to-text | likes 7771 | downloads 214555）
+- [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)（trendingScore 2475，image-text-to-text | likes 3120 | downloads 22053345）
+- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)（trendingScore 944，image-text-to-text | likes 1365 | downloads 2238683）
+- [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)（trendingScore 752，image-text-to-text | likes 3033 | downloads 35075）
+- [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)（trendingScore 567，text-generation | likes 2915 | downloads 39690）
+- [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)（trendingScore 518，automatic-speech-recognition | likes 731 | downloads 15019）
+- [Qwen/Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)（trendingScore 481，image-text-to-text | likes 875 | downloads 156790）
+- [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B)（trendingScore 472，text-generation | likes 1200 | downloads 33718）
+- [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)（trendingScore 429，image-to-image | likes 519 | downloads 1481）
+- [google/medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it)（trendingScore 390，image-text-to-text | likes 786 | downloads 9906）
 
 ## 最新论文
-- [AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://arxiv.org/abs/2612.13684v1)（arXiv，2026-12-08T18:56:50Z）
-- [Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation](https://arxiv.org/abs/2612.13678v1)（arXiv，2026-12-08T18:55:21Z）
-- [OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](https://arxiv.org/abs/2612.13675v1)（arXiv，2026-12-08T18:54:25Z）
-- [Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue](https://arxiv.org/abs/2612.13673v1)（arXiv，2026-12-08T18:53:15Z）
-- [Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](https://arxiv.org/abs/2612.13667v1)（arXiv，2026-12-08T18:46:57Z）
-- [A standardized schema for automated meta-analysis of white-matter tracts literature](https://arxiv.org/abs/2612.13658v1)（arXiv，2026-12-08T18:40:24Z）
-- [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645v1)（arXiv，2026-12-08T18:28:55Z）
-- [FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation](https://arxiv.org/abs/2612.13637v1)（arXiv，2026-12-08T18:24:07Z）
-- [Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3](https://huggingface.co/papers/2612.13358)（Hugging Face Daily Papers，2026-12-08T00:00:00.000Z）
-- [Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation](https://huggingface.co/papers/2612.13564)（Hugging Face Daily Papers，2026-12-08T00:00:00.000Z）
+- [Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](https://arxiv.org/abs/2612.15491v1)（arXiv，2026-12-09T18:59:52Z）
+- [On the science of autonomous research and discovery I](https://arxiv.org/abs/2612.15488v1)（arXiv，2026-12-09T18:59:03Z）
+- [AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim](https://arxiv.org/abs/2612.15487v1)（arXiv，2026-12-09T18:58:34Z）
+- [CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies](https://arxiv.org/abs/2612.15475v1)（arXiv，2026-12-09T18:54:52Z）
+- [Proof or Hack? Hacks are Contagious, Intelligence is Less So](https://arxiv.org/abs/2612.15466v1)（arXiv，2026-12-09T18:50:10Z）
+- [Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization](https://arxiv.org/abs/2612.15448v1)（arXiv，2026-12-09T18:42:44Z）
+- [Training LLMs to Guide Research by Studying AI Research Papers](https://arxiv.org/abs/2612.15445v1)（arXiv，2026-12-09T18:40:59Z）
+- [Can Language Models Learn from Failures Alone at Test Time?](https://arxiv.org/abs/2612.15433v1)（arXiv，2026-12-09T18:33:24Z）
+- [SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation](https://huggingface.co/papers/2612.14607)（Hugging Face Daily Papers，2026-12-09T00:00:00.000Z）
+- [ReDefiNER: Rule-Defined Named Entity Recognition](https://huggingface.co/papers/2612.14592)（Hugging Face Daily Papers，2026-12-09T00:00:00.000Z）
 
 _数据来源见 docs/SOURCES.md；失败源保留上次快照，报告不编数据。_
