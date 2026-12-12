@@ -1,4 +1,4 @@
-# 热点雷达日报（2026-12-11T16:07:07.958201+00:00）
+# 热点雷达日报（2026-12-12T15:24:03.598251+00:00）
 
 ## 本次运行
 - 数据源：20 个，成功 20 个，失败 0 个
@@ -6,26 +6,24 @@
 - AI 区：抓到 95 条，去重 0 条，丢弃 0 条，入库 95 条
 
 ## 今日新增话题
-- [黄河石林的弯挡不住上进的心](https://www.douyin.com/search/%E9%BB%84%E6%B2%B3%E7%9F%B3%E6%9E%97%E7%9A%84%E5%BC%AF%E6%8C%A1%E4%B8%8D%E4%BD%8F%E4%B8%8A%E8%BF%9B%E7%9A%84%E5%BF%83?type=general)
-- [《鸣潮：永明的烬焰》PV｜Time to Dream](https://www.bilibili.com/video/BV13PCxzUEV9)
-- [高盛考虑将投行初级员工招聘规模削减至少10%，AI提升效率成重要因素](https://36kr.com/newsflashes/4107825616668164?f=rss)
-- [高德地图“分屏导航”功能官宣支持华为鸿蒙折叠屏手机：左看车道、右看前路](https://www.ithome.com/1/040/343.htm)
-- [马斯克警告「数据中心债务危机已经来了」，折射出哪些信号？](https://www.zhihu.com/question/2114660127559251193)
-- [零门槛看懂《复联5》！两万字讲透《复联4》后33部影视剧！进影院前必看！](https://www.bilibili.com/video/BV13DCEzPEi7)
-- [陈师傅出摊卖10元一杯苹果糖](https://www.kuaishou.com/short-video/3x97v6c8sewyr7k)
-- [闪婚后丈夫发现妻子患精神分裂症](https://www.baidu.com/s?wd=%E9%97%AA%E5%A9%9A%E5%90%8E%E4%B8%88%E5%A4%AB%E5%8F%91%E7%8E%B0%E5%A6%BB%E5%AD%90%E6%82%A3%E7%B2%BE%E7%A5%9E%E5%88%86%E8%A3%82%E7%97%87)
-- [金砖国家治国理政研讨会举办](https://www.douyin.com/search/%E9%87%91%E7%A0%96%E5%9B%BD%E5%AE%B6%E6%B2%BB%E5%9B%BD%E7%90%86%E6%94%BF%E7%A0%94%E8%AE%A8%E4%BC%9A%E4%B8%BE%E5%8A%9E?type=general)
-- [邵永灵谈内塔尼亚胡下台后油价下跌](https://www.toutiao.com/trending/7718003848530365961/)
-- [【逆水寒×洛天依】新歌首曝 |《跳出虚拟》：我想要站在你面前！](https://www.bilibili.com/video/BV1LjC7zqESQ)
-- [这天气德爷跟贝爷来了也得喊爸爸](https://www.bilibili.com/video/BV1LiCtzeE9p)
-- [还原我车祸昏迷后做的梦](https://www.bilibili.com/video/BV13CCqzDEhw)
-- [‌‌超体四周年，和陈瑶张予曦一起超秀！](https://www.bilibili.com/video/BV1r8CEz2EtU)
-- [谁能不爱这个“胖妞”](https://www.baidu.com/s?wd=%E8%B0%81%E8%83%BD%E4%B8%8D%E7%88%B1%E8%BF%99%E4%B8%AA%E2%80%9C%E8%83%96%E5%A6%9E%E2%80%9D)
+- [马斯克给美国孩子送SpaceX股票：这张“太空大饼”有多大？](https://www.thepaper.cn/newsDetail_forward_34660419)
+- [马斯克出庭与前女友争儿子抚养权](https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%87%BA%E5%BA%AD%E4%B8%8E%E5%89%8D%E5%A5%B3%E5%8F%8B%E4%BA%89%E5%84%BF%E5%AD%90%E6%8A%9A%E5%85%BB%E6%9D%83)
+- [香港特首现身霍启山娜然婚礼](https://www.kuaishou.com/short-video/3xemdb4exmygqfa)
+- [飞行员签完你的签你的](https://www.baidu.com/s?wd=%E9%A3%9E%E8%A1%8C%E5%91%98%E7%AD%BE%E5%AE%8C%E4%BD%A0%E7%9A%84%E7%AD%BE%E4%BD%A0%E7%9A%84)
+- [顺丰真正的问题是什么](https://www.baidu.com/s?wd=%E9%A1%BA%E4%B8%B0%E7%9C%9F%E6%AD%A3%E7%9A%84%E9%97%AE%E9%A2%98%E6%98%AF%E4%BB%80%E4%B9%88)
+- [霍启山娜然给霍启刚郭晶晶敬茶](https://s.weibo.com/weibo?q=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E7%BB%99%E9%9C%8D%E5%90%AF%E5%88%9A%E9%83%AD%E6%99%B6%E6%99%B6%E6%95%AC%E8%8C%B6)
+- [霍启山娜然婚礼酒会](https://www.kuaishou.com/short-video/3x5tgqmif958a3s)
+- [霍启山娜然婚礼照公布](https://www.toutiao.com/trending/7718013376035848228/)
+- [霍启山娜然婚礼上的郭晶晶](https://www.kuaishou.com/short-video/3xxxg8293273msw)
+- [霍启山娜然大婚](https://www.toutiao.com/trending/7716843151004959270/)
+- [霍启山亲吻娜然](https://s.weibo.com/weibo?q=%E9%9C%8D%E5%90%AF%E5%B1%B1%E4%BA%B2%E5%90%BB%E5%A8%9C%E7%84%B6)
+- [霍启仁老婆腹部隆起疑怀孕](https://s.weibo.com/weibo?q=%E9%9C%8D%E5%90%AF%E4%BB%81%E8%80%81%E5%A9%86%E8%85%B9%E9%83%A8%E9%9A%86%E8%B5%B7%E7%96%91%E6%80%80%E5%AD%95)
+- [陈法蓉回应参加霍启山娜然婚礼](https://s.weibo.com/weibo?q=%E9%99%88%E6%B3%95%E8%93%89%E5%9B%9E%E5%BA%94%E5%8F%82%E5%8A%A0%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC)
+- [陈梦称希望能开办更多乒乓球学校，人生下半场刚起步，你对她之后的发展有哪些期待？](https://www.zhihu.com/question/2114472420040103008)
+- [长江证券：公司北交所股票做市交易业务资格获批](https://36kr.com/newsflashes/4109061739841032?f=rss)
 
 ## 跨平台热议
-- 张萌吃鱼生感染肝吸虫（2 个平台：weibo,toutiao，最高热度 —）
-- “新疆乌鲁木齐停车费无上限”不实（2 个平台：baidu,douyin，最高热度 —）
-- 特朗普谈中方将出席G20峰会（2 个平台：weibo,baidu，最高热度 —）
+- 霍启山亲吻娜然（2 个平台：weibo,kuaishou，最高热度 —）
 
 ## 各平台条数
 - bilibili：30 条
@@ -41,16 +39,16 @@
 - ithome：12 条
 
 ## AI 趋势模型 Top 10
-- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（trendingScore 3465，image-text-to-text | likes 8365 | downloads 244580）
-- [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)（trendingScore 1596，image-text-to-text | likes 3353 | downloads 24144575）
-- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)（trendingScore 1136，image-text-to-text | likes 1630 | downloads 2793716）
-- [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)（trendingScore 625，image-text-to-text | likes 3127 | downloads 36815）
-- [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)（trendingScore 606，image-to-image | likes 761 | downloads 3749）
-- [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)（trendingScore 563，automatic-speech-recognition | likes 819 | downloads 18559）
-- [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B)（trendingScore 459，text-generation | likes 690 | downloads 5992）
-- [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)（trendingScore 414，text-generation | likes 3012 | downloads 43114）
-- [strata-engine/Qwen4-35B-A3B-Strata](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata)（trendingScore 386，text-generation | likes 871 | downloads 1458348）
-- [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy)（trendingScore 327，image-to-image | likes 522 | downloads 116145）
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（trendingScore 2581，image-text-to-text | likes 8781 | downloads 269386）
+- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)（trendingScore 1307，image-text-to-text | likes 1873 | downloads 3618347）
+- [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)（trendingScore 1245，image-text-to-text | likes 3532 | downloads 26277564）
+- [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)（trendingScore 675，image-to-image | likes 878 | downloads 5285）
+- [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)（trendingScore 600，automatic-speech-recognition | likes 896 | downloads 23495）
+- [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)（trendingScore 543，image-text-to-text | likes 3185 | downloads 38963）
+- [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B)（trendingScore 511，text-generation | likes 1179 | downloads 8899）
+- [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy)（trendingScore 411，image-to-image | likes 677 | downloads 226219）
+- [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)（trendingScore 344，text-generation | likes 3074 | downloads 48112）
+- [GensPI/Vidu-S3](https://huggingface.co/GensPI/Vidu-S3)（trendingScore 326，image-to-video | likes 603 | downloads 0）
 
 ## 最新论文
 - [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347v1)（arXiv，2026-12-10T18:59:59Z）
@@ -61,7 +59,7 @@
 - [Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse](https://arxiv.org/abs/2612.17322v1)（arXiv，2026-12-10T18:58:23Z）
 - [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](https://arxiv.org/abs/2612.17319v1)（arXiv，2026-12-10T18:57:36Z）
 - [Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning](https://arxiv.org/abs/2612.17312v1)（arXiv，2026-12-10T18:56:02Z）
+- [Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead](https://huggingface.co/papers/2612.17284)（Hugging Face Daily Papers，2026-12-10T00:00:00.000Z）
 - [How to Train a Frontier LLM-based ASR Model](https://huggingface.co/papers/2612.15931)（Hugging Face Daily Papers，2026-12-10T00:00:00.000Z）
-- [Flow Model Post-Training as Representation Distribution Matching](https://huggingface.co/papers/2612.16508)（Hugging Face Daily Papers，2026-12-10T00:00:00.000Z）
 
 _数据来源见 docs/SOURCES.md；失败源保留上次快照，报告不编数据。_
