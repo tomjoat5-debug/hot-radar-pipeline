@@ -1,34 +1,33 @@
-# 热点雷达日报（2026-12-16T12:06:26.037390+00:00）
+# 热点雷达日报（2026-12-17T06:54:19.932329+00:00）
 
 ## 本次运行
-- 数据源：20 个，成功 18 个，失败 2 个
-- 热榜：抓到 212 条，去重 0 条，丢弃 0 条，入库 212 条
-- AI 区：抓到 87 条，去重 0 条，丢弃 0 条，入库 87 条
-- 失败的源（已保留上次快照）：
-  - baidu: baidu: HTTP Error 522: Origin Connection Time-out
-  - arxiv: arxiv: HTTP Error 429: Unknown Error
+- 数据源：20 个，成功 20 个，失败 0 个
+- 热榜：抓到 232 条，去重 0 条，丢弃 0 条，入库 232 条
+- AI 区：抓到 95 条，去重 0 条，丢弃 0 条，入库 95 条
 
 ## 今日新增话题
-- [龙餐馆进入奥斯卡国际影片短名单](https://www.toutiao.com/trending/7718940349326131236/)
-- [高铁电气：中标1.29亿元项目，占公司2025年营业收入的10.89%](https://36kr.com/newsflashes/4114784349259524?f=rss)
-- [高市被提醒想想蘑菇云下曾发生过啥](https://www.toutiao.com/trending/7719428126085877284/)
-- [高市离开后墨西哥女总统表情亮了](https://www.toutiao.com/trending/7719857335648292402/)
-- [高市早苗G20记者会避谈无核三原则](https://www.toutiao.com/trending/7719441049550179894/)
-- [高市G20合影站最后让日网民破防](https://www.toutiao.com/trending/7718718197394997311/)
-- [马丽艾伦魏翔都是好演员，为何离了沈腾票房就是不行？](https://www.zhihu.com/question/2022350806599434830)
-- [马上评｜国保单位“花钱打点”即可私游，四方都要被问责](https://www.thepaper.cn/newsDetail_forward_34709779)
-- [马上评｜名创优品的“分层社保”就是在公然违法](https://www.thepaper.cn/newsDetail_forward_34710793)
-- [须鲸：独属此生此世的奇观](https://www.bilibili.com/video/BV16VUTz4E5g)
-- [顺直大改造S2EP4----金牌调解rapper和小蛋糕的世纪争端！](https://www.bilibili.com/video/BV1u7UMzCE8N)
-- [【零基础学中餐】第一课：刀工入门！厨房小白也能听懂的基本功](https://www.bilibili.com/video/BV1v6CDzFExM)
-- [问界新M7售价28.98万起](https://s.weibo.com/weibo?q=%E9%97%AE%E7%95%8C%E6%96%B0M7%E5%94%AE%E4%BB%B728.98%E4%B8%87%E8%B5%B7)
-- [长和旗下屈臣氏据悉拟于年底前提交香港和伦敦双重上市申请](https://36kr.com/newsflashes/4114788229662212?f=rss)
-- [金刚光伏：全资孙公司与算力客户销售合同总金额由1.59亿元调整为1.39亿元](https://36kr.com/newsflashes/4114781879633409?f=rss)
+- [黄仁勋对企业 5% 末等淘汰的看法有道理吗？](https://www.zhihu.com/question/2114411266437665322)
+- [鸿蒙也有安卓模拟器：Ohdroid 登陆华为应用市场，microG 和 Magisk 开箱即用](https://www.ithome.com/1/043/156.htm)
+- [鲁豫对话张家齐：十米台上的月亮，会照向更远的地方 | 陈鲁豫·慢谈EP30【视频播客】](https://www.bilibili.com/video/BV1XnUAzKETy)
+- [高市献媚意总理日官员神情错愕](https://www.toutiao.com/trending/7719703580625686057/)
+- [高市早苗被批夸大日美会晤](https://www.kuaishou.com/short-video/3xmbe5fk2qm3sq4)
+- [高市早苗被35分钟日美会谈泼冷水，无联合声明与新成果，为何她此次赴美屡遭冷遇？](https://www.zhihu.com/question/2116796175462557409)
+- [高市早苗直呼意大利总理名字引群嘲](https://s.weibo.com/weibo?q=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E7%9B%B4%E5%91%BC%E6%84%8F%E5%A4%A7%E5%88%A9%E6%80%BB%E7%90%86%E5%90%8D%E5%AD%97%E5%BC%95%E7%BE%A4%E5%98%B2)
+- [高市早苗又又又翻车了](https://www.kuaishou.com/short-video/3xj3h285cgdurcs)
+- [骑士130:112大胜魔术](https://www.douyin.com/search/%E9%AA%91%E5%A3%AB130%3A112%E5%A4%A7%E8%83%9C%E9%AD%94%E6%9C%AF?type=general)
+- [马上评｜杜英哲一审被判无期，艺考培训不能沦为“隐秘角落”](https://www.thepaper.cn/newsDetail_forward_34713108)
+- [马上评｜免费洗眼镜换来8条差评：戾气伤人，损人害己](https://www.thepaper.cn/newsDetail_forward_34719005)
+- [风雪挡不住奔赴会宁震中的脚步](https://www.kuaishou.com/short-video/3xubk2btzatxv96)
+- [青稚比白小纯还在乎白小纯](https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E6%AF%94%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BF%98%E5%9C%A8%E4%B9%8E%E7%99%BD%E5%B0%8F%E7%BA%AF)
+- [雪中悍刀行动画开播](https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%8A%A8%E7%94%BB%E5%BC%80%E6%92%AD?type=general)
+- [雨雪冰冻来袭 这些风险需警惕](https://www.baidu.com/s?wd=%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB%E6%9D%A5%E8%A2%AD%20%E8%BF%99%E4%BA%9B%E9%A3%8E%E9%99%A9%E9%9C%80%E8%AD%A6%E6%83%95)
 
 ## 跨平台热议
-- 习近平出席G20峰会第二阶段会议（1 个平台：baidu，最高热度 —）
-- 宇树科技：拟用35亿闲置资金理财（1 个平台：baidu，最高热度 —）
-- 这些降雪天气相关信息都是假的（1 个平台：baidu，最高热度 —）
+- 羊年春晚官宣（3 个平台：weibo,baidu,toutiao，最高热度 —）
+- 习近平圆满结束出席G20峰会（2 个平台：baidu,kuaishou，最高热度 —）
+- 特朗普：若美不卖 中国很快能造好芯片（2 个平台：baidu,toutiao，最高热度 —）
+- 羊年春晚主题主标识发布（2 个平台：douyin,kuaishou，最高热度 —）
+- 美参院通过法案禁售中国车至2042年（2 个平台：baidu,toutiao，最高热度 —）
 
 ## 各平台条数
 - bilibili：30 条
@@ -44,27 +43,27 @@
 - ithome：12 条
 
 ## AI 趋势模型 Top 10
-- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)（trendingScore 2626，image-text-to-text | likes 3062 | downloads 22018）
-- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（trendingScore 1676，image-text-to-text | likes 10044 | downloads 331870）
-- [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)（trendingScore 875，image-to-image | likes 1248 | downloads 7989）
-- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)（trendingScore 765，image-text-to-text | likes 2310 | downloads 4766974）
-- [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)（trendingScore 738，image-text-to-text | likes 4074 | downloads 31858394）
-- [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)（trendingScore 698，text-to-audio | likes 918 | downloads 6745）
-- [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy)（trendingScore 587，image-to-image | likes 1078 | downloads 384341）
-- [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B)（trendingScore 565，text-generation | likes 1618 | downloads 14787）
-- [ukisai/Swift-Qwen4-35B-A3B](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B)（trendingScore 451，image-text-to-text | likes 596 | downloads 4050）
-- [SteelmanLabs/Dexter-1-0.8B](https://huggingface.co/SteelmanLabs/Dexter-1-0.8B)（trendingScore 336，robotics | likes 519 | downloads 1572）
+- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)（trendingScore 2824，image-text-to-text | likes 3360 | downloads 44508）
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（trendingScore 1570，image-text-to-text | likes 10223 | downloads 355962）
+- [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)（trendingScore 749，text-to-audio | likes 1009 | downloads 7849）
+- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)（trendingScore 729，image-text-to-text | likes 2387 | downloads 5044120）
+- [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)（trendingScore 657，image-text-to-text | likes 4162 | downloads 33426285）
+- [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)（trendingScore 610，image-to-image | likes 1319 | downloads 8624）
+- [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy)（trendingScore 491，image-to-image | likes 1161 | downloads 409761）
+- [ukisai/Swift-Qwen4-35B-A3B](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B)（trendingScore 461，image-text-to-text | likes 635 | downloads 4901）
+- [SteelmanLabs/Dexter-1-0.8B](https://huggingface.co/SteelmanLabs/Dexter-1-0.8B)（trendingScore 370，robotics | likes 578 | downloads 2962）
+- [thinkingmachines/Inkling-2-Mini-Base](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base)（trendingScore 338，image-text-to-text | likes 507 | downloads 7124）
 
 ## 最新论文
-- [Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models](https://huggingface.co/papers/2612.24482)（Hugging Face Daily Papers，2026-12-15T00:00:00.000Z）
-- [More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows](https://huggingface.co/papers/2612.24280)（Hugging Face Daily Papers，2026-12-15T00:00:00.000Z）
-- [CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](https://huggingface.co/papers/2612.24625)（Hugging Face Daily Papers，2026-12-15T00:00:00.000Z）
-- [TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](https://huggingface.co/papers/2612.24502)（Hugging Face Daily Papers，2026-12-15T00:00:00.000Z）
-- [From States to Transitions: Revisiting Representation Alignment in World-Action Models](https://huggingface.co/papers/2612.24271)（Hugging Face Daily Papers，2026-12-15T00:00:00.000Z）
-- [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959v1)（arXiv，2026-12-14T18:59:36Z）
-- [Silent Completion: What Language Models Do with Unstated Physical Premises](https://arxiv.org/abs/2612.22952v1)（arXiv，2026-12-14T18:59:13Z）
-- [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://arxiv.org/abs/2612.22951v1)（arXiv，2026-12-14T18:59:05Z）
-- [The Metacognitive Anatomy of Multi-Turn Failures in LLMs](https://arxiv.org/abs/2612.22939v1)（arXiv，2026-12-14T18:57:58Z）
-- [BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching](https://arxiv.org/abs/2612.22935v1)（arXiv，2026-12-14T18:57:31Z）
+- [Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](https://arxiv.org/abs/2612.27231v1)（arXiv，2026-12-16T18:59:56Z）
+- [Sampling a Language Model by Perturbing Its Weights](https://arxiv.org/abs/2612.27227v1)（arXiv，2026-12-16T18:59:34Z）
+- [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](https://arxiv.org/abs/2612.27226v1)（arXiv，2026-12-16T18:59:31Z）
+- [Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](https://arxiv.org/abs/2612.27214v1)（arXiv，2026-12-16T18:58:06Z）
+- [Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](https://arxiv.org/abs/2612.27211v1)（arXiv，2026-12-16T18:56:23Z）
+- [Conformal Prediction Under Calibration Data Leakage in Language Models](https://arxiv.org/abs/2612.27189v1)（arXiv，2026-12-16T18:51:33Z）
+- [Object-side Representation Engineering: Social Representations and their Function in Large Language Models](https://arxiv.org/abs/2612.27167v1)（arXiv，2026-12-16T18:43:22Z）
+- [Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels](https://arxiv.org/abs/2612.27149v1)（arXiv，2026-12-16T18:34:52Z）
+- [Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure](https://huggingface.co/papers/2612.26213)（Hugging Face Daily Papers，2026-12-16T00:00:00.000Z）
+- [Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](https://huggingface.co/papers/2612.25958)（Hugging Face Daily Papers，2026-12-16T00:00:00.000Z）
 
 _数据来源见 docs/SOURCES.md；失败源保留上次快照，报告不编数据。_
