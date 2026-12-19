@@ -1,29 +1,33 @@
-# 热点雷达日报（2026-12-18T06:17:30.281058+00:00）
+# 热点雷达日报（2026-12-19T05:56:43.576445+00:00）
 
 ## 本次运行
-- 数据源：20 个，成功 20 个，失败 0 个
-- 热榜：抓到 232 条，去重 0 条，丢弃 0 条，入库 232 条
+- 数据源：20 个，成功 19 个，失败 1 个
+- 热榜：抓到 212 条，去重 0 条，丢弃 0 条，入库 212 条
 - AI 区：抓到 95 条，去重 0 条，丢弃 0 条，入库 95 条
+- 失败的源（已保留上次快照）：
+  - weibo: weibo: The read operation timed out
 
 ## 今日新增话题
-- [黑河现2米长百斤大鱼](https://www.kuaishou.com/short-video/3xzjzwvtj85c6g4)
-- [《鸣潮》共鸣者战斗演示 | 安娜](https://www.bilibili.com/video/BV1hLUhzVEgE)
-- [鱼类一生都在水中，为什么它们的皮肤不会泡胀腐烂？](https://www.zhihu.com/question/444389644)
-- [高迪晒账户余额](https://www.kuaishou.com/short-video/3xcfm6qj2q9rxge)
-- [高市早苗干了件“羞耻可悲”的事](https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%B9%B2%E4%BA%86%E4%BB%B6%E2%80%9C%E7%BE%9E%E8%80%BB%E5%8F%AF%E6%82%B2%E2%80%9D%E7%9A%84%E4%BA%8B)
-- [高市在G20告了中国三状被无视](https://www.toutiao.com/trending/7720192197462658586/)
-- [马上评｜荣梓杉留给文艺界的教训：法不可违，艺不失德](https://www.thepaper.cn/newsDetail_forward_34723876)
-- [马上评｜为“不拖堂”立硬规矩，把学生的时间还给学生](https://www.thepaper.cn/newsDetail_forward_34728050)
-- [风雪中，被困在高寒路段的货车司机们](https://www.thepaper.cn/newsDetail_forward_34720489)
-- [青稚杂志成绩](https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E6%9D%82%E5%BF%97%E6%88%90%E7%BB%A9)
-- [雷军发文称小米汽车全系低温高速续航达成率超 60%，这一表现属于什么行业水平？](https://www.zhihu.com/question/2116186213304615856)
-- [《长官我不想干了》](https://www.bilibili.com/video/BV1ogmQzVERc)
-- [铠侠拟超300亿日元收购东芝菲律宾工厂，推进SSD组装内制化](https://36kr.com/newsflashes/4117259448078592?f=rss)
-- [释新闻｜菲律宾副总统莎拉·杜特尔特遭弹劾定罪：15张有罪票背后的家族站队](https://www.thepaper.cn/newsDetail_forward_34722903)
-- [《逆战：未来》X《灵笼》联动特别篇实机 | 为灯塔而战！](https://www.bilibili.com/video/BV1KsmmzEEkc)
+- [魏大勋被父亲告诫不能强奸](https://www.kuaishou.com/short-video/3xyznttitfjiqfa)
+- [马筱梅回应霍启山娜然结婚没被邀请](https://www.toutiao.com/trending/7720617038732870170/)
+- [马上评｜女大学生泼咖啡，这份高校通报为何难以服众](https://www.thepaper.cn/newsDetail_forward_34731962)
+- [首批主动ETF上市近一月，部分基金持仓结构变动快](https://36kr.com/newsflashes/4118560546541826?f=rss)
+- [韩国将把AI补贴与用户数量挂钩，三家企业角逐市场份额](https://36kr.com/newsflashes/4118562511704065?f=rss)
+- [雷霆对阵黄蜂小米切尔受伤](https://www.douyin.com/search/%E9%9B%B7%E9%9C%86%E5%AF%B9%E9%98%B5%E9%BB%84%E8%9C%82%E5%B0%8F%E7%B1%B3%E5%88%87%E5%B0%94%E5%8F%97%E4%BC%A4?type=general)
+- [雪中悍刀行动画世子归来](https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%8A%A8%E7%94%BB%E4%B8%96%E5%AD%90%E5%BD%92%E6%9D%A5?type=general)
+- [雪中徐家军全员硬骨头](https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E5%BE%90%E5%AE%B6%E5%86%9B%E5%85%A8%E5%91%98%E7%A1%AC%E9%AA%A8%E5%A4%B4?type=general)
+- [“雨爱，但是冻雨”](https://www.bilibili.com/video/BV1kcUvzuEuW)
+- [阴雨天持续，上海地铁回应限速疑问：不会常态化限速，视情采取措施](https://www.thepaper.cn/newsDetail_forward_34733634)
+- [酒鬼女神OP｜但是纯手绘亿帧版                                             【bilibilionly同人扶持计划】](https://www.bilibili.com/video/BV1kZUez3EQW)
+- [郑丽文表态要严惩吃里扒外者](https://www.toutiao.com/trending/7720848291377712682/)
+- [适当提高养老金战略背后](https://www.toutiao.com/trending/7718153015752393226/)
+- [退役士兵可免试读本科，山东、广东、四川、福建等发布通知](https://www.thepaper.cn/newsDetail_forward_34729414)
+- [路易吉因枪杀美医保巨头CEO被判 35 年监禁，如何解读这一判决？](https://www.zhihu.com/question/2117518434930128048)
 
 ## 跨平台热议
-- 詹姆斯再现双手滑翔暴扣（2 个平台：douyin,kuaishou，最高热度 —）
+- 人民日报评尊界事件（2 个平台：baidu,toutiao，最高热度 —）
+- “尊界V800事件”调查结果发布（2 个平台：baidu,douyin，最高热度 —）
+- 江汽集团致歉（2 个平台：douyin,toutiao，最高热度 —）
 
 ## 各平台条数
 - bilibili：30 条
@@ -39,16 +43,16 @@
 - ithome：12 条
 
 ## AI 趋势模型 Top 10
-- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)（trendingScore 3022，image-text-to-text | likes 3664 | downloads 66827）
-- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（trendingScore 1430，image-text-to-text | likes 10485 | downloads 378565）
-- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)（trendingScore 921， | likes 983 | downloads 0）
-- [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)（trendingScore 815，text-to-audio | likes 1103 | downloads 9008）
-- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)（trendingScore 708，image-text-to-text | likes 2474 | downloads 5480647）
-- [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)（trendingScore 612，image-text-to-text | likes 4290 | downloads 34959868）
-- [ukisai/Swift-Qwen4-35B-A3B](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B)（trendingScore 483，image-text-to-text | likes 699 | downloads 5602）
-- [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy)（trendingScore 403，image-to-image | likes 1266 | downloads 431816）
-- [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)（trendingScore 380，image-to-image | likes 1365 | downloads 9175）
-- [thinkingmachines/Inkling-2-Mini-Base](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base)（trendingScore 347，image-text-to-text | likes 546 | downloads 8236）
+- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)（trendingScore 3173，image-text-to-text | likes 3877 | downloads 90338）
+- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)（trendingScore 1388，image-text-to-text | likes 1517 | downloads 6081）
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（trendingScore 1228，image-text-to-text | likes 10617 | downloads 403520）
+- [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)（trendingScore 661，text-to-audio | likes 1156 | downloads 9944）
+- [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)（trendingScore 527，image-text-to-text | likes 4338 | downloads 36286946）
+- [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)（trendingScore 485，image-text-to-text | likes 570 | downloads 1840）
+- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)（trendingScore 484，image-text-to-text | likes 2489 | downloads 5775642）
+- [LoyalAI/loyal-6gb](https://huggingface.co/LoyalAI/loyal-6gb)（trendingScore 387，text-generation | likes 510 | downloads 147378）
+- [apple/FLiTo](https://huggingface.co/apple/FLiTo)（trendingScore 367，image-to-3d | likes 448 | downloads 0）
+- [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5)（trendingScore 358，image-to-video | likes 16244 | downloads 3367235）
 
 ## 最新论文
 - [On Post-Hoc Dimensionality Reduction of Text Embeddings](https://arxiv.org/abs/2612.29450v1)（arXiv，2026-12-17T18:59:59Z）
@@ -59,7 +63,7 @@
 - [Executable annotations of SAE features](https://arxiv.org/abs/2612.29416v1)（arXiv，2026-12-17T18:56:59Z）
 - [DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](https://arxiv.org/abs/2612.29415v1)（arXiv，2026-12-17T18:56:48Z）
 - [What Your Policy Cannot See: Robot Data Curation via Observability Estimation](https://arxiv.org/abs/2612.29411v1)（arXiv，2026-12-17T18:56:28Z）
-- [Generative Verification of Evolving Code States for Early Feedback and RL Rewards](https://huggingface.co/papers/2612.29253)（Hugging Face Daily Papers，2026-12-17T17:52:14.000Z）
-- [WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://huggingface.co/papers/2612.29238)（Hugging Face Daily Papers，2026-12-17T17:43:42.000Z）
+- [Benchmarking Embodied Fluid Intelligence](https://huggingface.co/papers/2612.29393)（Hugging Face Daily Papers，2026-12-17T18:51:00.000Z）
+- [A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models](https://huggingface.co/papers/2612.28528)（Hugging Face Daily Papers，2026-12-17T12:24:06.000Z）
 
 _数据来源见 docs/SOURCES.md；失败源保留上次快照，报告不编数据。_
