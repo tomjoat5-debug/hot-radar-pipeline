@@ -1,32 +1,34 @@
-# 热点雷达日报（2026-12-23T06:54:44.983426+00:00）
+# 热点雷达日报（2026-12-24T07:05:11.684107+00:00）
 
 ## 本次运行
-- 数据源：20 个，成功 20 个，失败 0 个
-- 热榜：抓到 232 条，去重 0 条，丢弃 0 条，入库 232 条
+- 数据源：20 个，成功 19 个，失败 1 个
+- 热榜：抓到 212 条，去重 0 条，丢弃 0 条，入库 212 条
 - AI 区：抓到 95 条，去重 0 条，丢弃 0 条，入库 95 条
+- 失败的源（已保留上次快照）：
+  - toutiao: toutiao: HTTP Error 429: Too Many Requests
 
 ## 今日新增话题
-- [黄轩刘浩存二搭演夫妻](https://www.toutiao.com/trending/7721586023814054450/)
-- [魏家凉皮冬天工服还穿短袖](https://www.baidu.com/s?wd=%E9%AD%8F%E5%AE%B6%E5%87%89%E7%9A%AE%E5%86%AC%E5%A4%A9%E5%B7%A5%E6%9C%8D%E8%BF%98%E7%A9%BF%E7%9F%AD%E8%A2%96)
-- [马拉多纳死亡案宣判：6名医护人员都有罪，最高被判10年](https://www.thepaper.cn/newsDetail_forward_34765151)
-- [马拉多纳死亡案宣判](https://www.douyin.com/search/%E9%A9%AC%E6%8B%89%E5%A4%9A%E7%BA%B3%E6%AD%BB%E4%BA%A1%E6%A1%88%E5%AE%A3%E5%88%A4?type=general)
-- [马上评｜河道淘宝不是“万人考古”，出土文物理应上交](https://www.thepaper.cn/newsDetail_forward_34760226)
-- [马上评｜恶意差评攻击，能不能定“破坏生产经营罪”？](https://www.thepaper.cn/newsDetail_forward_34761510)
-- [马上测｜拆解高仿假黄金：能蒙过光谱仪，火熔检测现原形](https://www.thepaper.cn/newsDetail_forward_34761179)
-- [韩国央行：网络威胁、AI投资放缓和私营部门债务可能带来金融稳定风险](https://36kr.com/newsflashes/4124379041353984?f=rss)
-- [“霍尔果斯数万车辆滞留”不实](https://www.douyin.com/search/%E2%80%9C%E9%9C%8D%E5%B0%94%E6%9E%9C%E6%96%AF%E6%95%B0%E4%B8%87%E8%BD%A6%E8%BE%86%E6%BB%9E%E7%95%99%E2%80%9D%E4%B8%8D%E5%AE%9E?type=general)
-- [陌生人凌晨从床上抬走女子送戒瘾机构](https://s.weibo.com/weibo?q=%E9%99%8C%E7%94%9F%E4%BA%BA%E5%87%8C%E6%99%A8%E4%BB%8E%E5%BA%8A%E4%B8%8A%E6%8A%AC%E8%B5%B0%E5%A5%B3%E5%AD%90%E9%80%81%E6%88%92%E7%98%BE%E6%9C%BA%E6%9E%84)
-- [长三角标准一体化，计划到明年底联合研制20项以上国际标准](https://36kr.com/newsflashes/4124339049156871?f=rss)
-- [那些在苏客松开始的故事，后来怎么样了？｜Live Notes](https://36kr.com/p/4124247837626625?f=rss)
-- [逼生3胎男子称心疼妻子熬夜上班](https://www.baidu.com/s?wd=%E9%80%BC%E7%94%9F3%E8%83%8E%E7%94%B7%E5%AD%90%E7%A7%B0%E5%BF%83%E7%96%BC%E5%A6%BB%E5%AD%90%E7%86%AC%E5%A4%9C%E4%B8%8A%E7%8F%AD)
-- [追觅部分产品在京东近半价清仓](https://www.toutiao.com/trending/7722000828932079654/)
-- [追觅俞浩回应注资：感谢东哥和京东，深刻反思、决不辜负每一份信任](https://www.ithome.com/1/045/926.htm)
+- [黑白炫彩简单拿?《洛克王国:世界》S6掀桌了?](https://www.bilibili.com/video/BV163UDzmELc)
+- [黑尾酱疑似再婚了](https://s.weibo.com/weibo?q=%E9%BB%91%E5%B0%BE%E9%85%B1%E7%96%91%E4%BC%BC%E5%86%8D%E5%A9%9A%E4%BA%86)
+- [鲁花在松原成立高端食用油公司，注册资本3000万](https://36kr.com/newsflashes/4125812806505225?f=rss)
+- [鬼灭之刃·无限城篇 实弥VS黑死眸（3）](https://www.bilibili.com/video/BV1b2U1zEEWL)
+- [马踏飞燕的「燕」，最大可能是什么鸟类？](https://www.zhihu.com/question/2004975856309728694)
+- [马上评｜冬天穿短袖工装，魏家凉皮别对员工太“凉”](https://www.thepaper.cn/newsDetail_forward_34775262)
+- [香港把夹公仔列入赌博修例规管](https://www.kuaishou.com/short-video/3xk4k7mdnem8cfy)
+- [面壁智能首届Tech Day：端侧AI开始算商业账](https://36kr.com/p/4124616297320454?f=rss)
+- [零下40度到底冷到什么程度](https://www.kuaishou.com/short-video/3xqzbviaha73m5y)
+- [雪中动画老黄辞别徐凤年](https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E5%8A%A8%E7%94%BB%E8%80%81%E9%BB%84%E8%BE%9E%E5%88%AB%E5%BE%90%E5%87%A4%E5%B9%B4?type=general)
+- [隐瞒之事丈夫自曝从未爱过妻子](https://www.kuaishou.com/short-video/3xcv47hytqh64yu)
+- [《阴阳师》×魔卡少女樱第二弹丨联动PV：倚梦飞行](https://www.bilibili.com/video/BV14kUrzvEGp)
+- [长津湖战役胜利76周年](https://www.douyin.com/search/%E9%95%BF%E6%B4%A5%E6%B9%96%E6%88%98%E5%BD%B9%E8%83%9C%E5%88%A976%E5%91%A8%E5%B9%B4?type=general)
+- [长津湖](https://s.weibo.com/weibo?q=%E9%95%BF%E6%B4%A5%E6%B9%96)
+- [金靖说张凌赫到最后还在帮她想办法](https://s.weibo.com/weibo?q=%E9%87%91%E9%9D%96%E8%AF%B4%E5%BC%A0%E5%87%8C%E8%B5%AB%E5%88%B0%E6%9C%80%E5%90%8E%E8%BF%98%E5%9C%A8%E5%B8%AE%E5%A5%B9%E6%83%B3%E5%8A%9E%E6%B3%95)
 
 ## 跨平台热议
-- 徐刘蔚被双开（2 个平台：weibo,kuaishou，最高热度 —）
-- 王安宇被那英公开处刑（2 个平台：weibo,baidu，最高热度 —）
-- 美国著名演员伊斯特伍德去世（2 个平台：douyin,kuaishou，最高热度 —）
-- 这组数据太提气（2 个平台：baidu,toutiao，最高热度 —）
+- 官方否认明星赵丽颖获评一级演员（2 个平台：weibo,baidu，最高热度 —）
+- 山西化工厂爆炸威力非常大（2 个平台：weibo,baidu，最高热度 —）
+- 长津湖战役胜利76周年（2 个平台：douyin,kuaishou，最高热度 —）
+- 这组数据太提气（1 个平台：toutiao，最高热度 —）
 
 ## 各平台条数
 - bilibili：30 条
@@ -42,27 +44,27 @@
 - ithome：12 条
 
 ## AI 趋势模型 Top 10
-- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)（trendingScore 2108，image-text-to-text | likes 2430 | downloads 29753）
-- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)（trendingScore 1317，image-text-to-text | likes 1542 | downloads 36579）
-- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)（trendingScore 1150，image-text-to-text | likes 4760 | downloads 152991）
-- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（trendingScore 860，image-text-to-text | likes 11345 | downloads 475674）
-- [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)（trendingScore 685，text-generation | likes 869 | downloads 11344）
-- [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)（trendingScore 657，image-text-to-text | likes 887 | downloads 7771）
-- [apple/FLiTo](https://huggingface.co/apple/FLiTo)（trendingScore 631，image-to-3d | likes 887 | downloads 68196）
-- [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF)（trendingScore 581，image-text-to-text | likes 756 | downloads 2018639）
-- [LoyalAI/loyal-6gb](https://huggingface.co/LoyalAI/loyal-6gb)（trendingScore 553，text-generation | likes 847 | downloads 340642）
-- [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5)（trendingScore 380，image-to-video | likes 16876 | downloads 3546168）
+- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)（trendingScore 2207，image-text-to-text | likes 2575 | downloads 34632）
+- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)（trendingScore 1424，image-text-to-text | likes 1696 | downloads 45627）
+- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)（trendingScore 954，image-text-to-text | likes 4896 | downloads 175509）
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（trendingScore 814，image-text-to-text | likes 11516 | downloads 496288）
+- [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)（trendingScore 721，text-generation | likes 956 | downloads 14012）
+- [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)（trendingScore 684，image-text-to-text | likes 937 | downloads 8832）
+- [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF)（trendingScore 634，image-text-to-text | likes 848 | downloads 2408280）
+- [apple/FLiTo](https://huggingface.co/apple/FLiTo)（trendingScore 626，image-to-3d | likes 967 | downloads 75403）
+- [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)（trendingScore 582，text-generation | likes 649 | downloads 328）
+- [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5)（trendingScore 374，image-to-video | likes 17027 | downloads 3635176）
 
 ## 最新论文
-- [Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies](https://arxiv.org/abs/2612.37735v1)（arXiv，2026-12-22T18:57:35Z）
-- [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](https://arxiv.org/abs/2612.37731v1)（arXiv，2026-12-22T18:56:53Z）
-- [Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](https://arxiv.org/abs/2612.37726v1)（arXiv，2026-12-22T18:55:53Z）
-- [VoxWM: A Self-Evolving Voxel World Model](https://arxiv.org/abs/2612.37697v1)（arXiv，2026-12-22T18:44:22Z）
-- [Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information](https://arxiv.org/abs/2612.37674v1)（arXiv，2026-12-22T18:36:09Z）
-- [Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection](https://arxiv.org/abs/2612.37660v1)（arXiv，2026-12-22T18:26:51Z）
-- [Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games](https://arxiv.org/abs/2612.37656v1)（arXiv，2026-12-22T18:24:47Z）
-- [PurpAgent: Integrating Security Reasoning into Coding Agents](https://arxiv.org/abs/2612.37651v1)（arXiv，2026-12-22T18:21:19Z）
-- [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://huggingface.co/papers/2612.37744)（Hugging Face Daily Papers，2026-12-22T00:00:00.000Z）
-- [WorkX: A Privacy-first and Cost-efficient AI Assistant](https://huggingface.co/papers/2612.36899)（Hugging Face Daily Papers，2026-12-22T00:00:00.000Z）
+- [Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work](https://arxiv.org/abs/2612.39769v1)（arXiv，2026-12-23T18:59:57Z）
+- [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://arxiv.org/abs/2612.39768v1)（arXiv，2026-12-23T18:59:52Z）
+- [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://arxiv.org/abs/2612.39766v1)（arXiv，2026-12-23T18:59:41Z）
+- [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](https://arxiv.org/abs/2612.39754v1)（arXiv，2026-12-23T18:58:02Z）
+- [New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis](https://arxiv.org/abs/2612.39749v1)（arXiv，2026-12-23T18:56:11Z）
+- [Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses](https://arxiv.org/abs/2612.39744v1)（arXiv，2026-12-23T18:53:43Z）
+- [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](https://arxiv.org/abs/2612.39741v1)（arXiv，2026-12-23T18:53:21Z）
+- [The Harness: One Agent Harness for Anything that Acts](https://arxiv.org/abs/2612.39739v1)（arXiv，2026-12-23T18:52:51Z）
+- [See2Work: Benchmarking Working Agents in Realistic Visual Workspaces](https://huggingface.co/papers/2612.39200)（Hugging Face Daily Papers，2026-12-23T00:00:00.000Z）
+- [JevBot: Embodied Decision Models as Efficient Robot-Use Agents](https://huggingface.co/papers/2612.38446)（Hugging Face Daily Papers，2026-12-23T00:00:00.000Z）
 
 _数据来源见 docs/SOURCES.md；失败源保留上次快照，报告不编数据。_
