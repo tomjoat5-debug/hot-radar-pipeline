@@ -1,4 +1,4 @@
-# 热点雷达日报（2026-12-26T06:59:57.963241+00:00）
+# 热点雷达日报（2026-12-27T06:53:19.315786+00:00）
 
 ## 本次运行
 - 数据源：20 个，成功 20 个，失败 0 个
@@ -6,27 +6,27 @@
 - AI 区：抓到 95 条，去重 0 条，丢弃 0 条，入库 95 条
 
 ## 今日新增话题
-- [黄多多在妈妈的镜头下更漂亮了](https://s.weibo.com/weibo?q=%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%9C%A8%E5%A6%88%E5%A6%88%E7%9A%84%E9%95%9C%E5%A4%B4%E4%B8%8B%E6%9B%B4%E6%BC%82%E4%BA%AE%E4%BA%86)
-- [鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】](https://www.bilibili.com/video/BV1PmS4zfESM)
-- [马斯克：明年AI将全方面超越人类](https://www.toutiao.com/trending/7722494768797794323/)
-- [马上评｜学生干部考试要亮牌，是“不放心”还是求关注？](https://www.thepaper.cn/newsDetail_forward_34786511)
-- [预祝各位干员新年快乐，感恩有大家的2026，新的一年，希望大家好好吃饭，天天开心！](https://www.bilibili.com/video/BV11PUXzcESH)
-- [韩系御姐穿搭感觉至上](https://www.douyin.com/search/%E9%9F%A9%E7%B3%BB%E5%BE%A1%E5%A7%90%E7%A9%BF%E6%90%AD%E6%84%9F%E8%A7%89%E8%87%B3%E4%B8%8A?type=general)
-- [零下25℃停暖普京质问官员钱去哪了](https://www.toutiao.com/trending/7723102990684454938/)
-- [阿里B2B将进一步打通1688和阿里国际站](https://36kr.com/newsflashes/4128543501281024?f=rss)
-- [铜仁女子瞒婚骗20万被捅死](https://www.kuaishou.com/short-video/3xers74jy32pezu)
-- [钱永刚教授提出家长要先搞清孩子是不是读书的料，读书并非越多越好，该观点值得普通家庭借鉴吗？](https://www.zhihu.com/question/2119724684799431350)
-- [金正恩携女儿朝鲜滑雪](https://www.kuaishou.com/short-video/3x4kmkfn3jwvz5w)
-- [金晨一句“午餐肉像假的”引热议，公众人物吐槽界限如何把握？法律解读](https://www.thepaper.cn/newsDetail_forward_34791372)
-- [金价暴跌核心原因](https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E6%A0%B8%E5%BF%83%E5%8E%9F%E5%9B%A0)
-- [金主爱从雪坡滑下 金正恩笑容灿烂](https://www.baidu.com/s?wd=%E9%87%91%E4%B8%BB%E7%88%B1%E4%BB%8E%E9%9B%AA%E5%9D%A1%E6%BB%91%E4%B8%8B%20%E9%87%91%E6%AD%A3%E6%81%A9%E7%AC%91%E5%AE%B9%E7%81%BF%E7%83%82)
-- [重温毛主席留下的传世名句](https://www.toutiao.com/trending/7723139517720805419/)
+- [鼠鼠机甲缴获大龙甲](https://www.kuaishou.com/short-video/3xphrpeipufr426)
+- [黑豹演员莱蒂希娅·赖特称卧推 130 公斤遭网友质疑，该成绩达成难度有多大？](https://www.zhihu.com/question/2118048594477462484)
+- [黑客借助AI攻击多家银企直联支付账户，有企业被盗百万元，将造成哪些影响？企业安全防护体系还能应对吗？](https://www.zhihu.com/question/2120432258137976834)
+- [鲁西南谢厨礼有多讲究](https://www.douyin.com/search/%E9%B2%81%E8%A5%BF%E5%8D%97%E8%B0%A2%E5%8E%A8%E7%A4%BC%E6%9C%89%E5%A4%9A%E8%AE%B2%E7%A9%B6?type=general)
+- [魔都眼｜排队近四小时看朱瞻基真迹，“八大山人”展何以火爆](https://www.thepaper.cn/newsDetail_forward_34787990)
+- [高盛：今年存储芯片价格暴涨300%，明年电脑价格再涨10%](https://www.thepaper.cn/newsDetail_forward_34795608)
+- [马斯克预测2035工作成爱好](https://s.weibo.com/weibo?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E9%A2%84%E6%B5%8B2035%E5%B7%A5%E4%BD%9C%E6%88%90%E7%88%B1%E5%A5%BD)
+- [马斯克明年计划采购2500亿美元的英伟达芯片，全世界买英伟达都要排队，凭什么他可以大量采购？](https://www.zhihu.com/question/2119369770411757974)
+- [马斯克 X 发文回忆宾大中国室友任宇翔：同车赴斯坦福，退学创业前已想造火箭](https://www.ithome.com/1/047/973.htm)
+- [马上评｜“最帅院士”出圈，不如关注科学本身](https://www.thepaper.cn/newsDetail_forward_34793164)
+- [韩股2026年盘点：上半年暴涨、下半年暴跌，年内涨幅几乎抹平](https://36kr.com/newsflashes/4129776763184646?f=rss)
+- [面对美国军事威胁，古巴已进入备战状态，古巴现有军事力量和防御体系能应对来自美国的压力吗？](https://www.zhihu.com/question/2120468740366262283)
+- [青稚总决赛首日伤害贡献双第一](https://www.douyin.com/search/%E9%9D%92%E7%A8%9A%E6%80%BB%E5%86%B3%E8%B5%9B%E9%A6%96%E6%97%A5%E4%BC%A4%E5%AE%B3%E8%B4%A1%E7%8C%AE%E5%8F%8C%E7%AC%AC%E4%B8%80?type=general)
+- [雷军直播忘关礼物 脸上特效乱飞](https://www.toutiao.com/trending/7723112240483746330/)
+- [雷军回应俞敏洪：多谢帮小米澎程宣传，回北京请你喝酒！](https://www.ithome.com/1/047/938.htm)
 
 ## 跨平台热议
-- 22岁乡镇女教师厕所烧炭身亡（2 个平台：weibo,toutiao，最高热度 —）
-- 76人大胜湖人（2 个平台：douyin,kuaishou，最高热度 —）
-- 中国AI公司拒绝向Anthropic授权（2 个平台：weibo,baidu，最高热度 —）
-- 黄多多在妈妈的镜头下更漂亮了（2 个平台：weibo,baidu，最高热度 —）
+- 曝孙怡吴宜泽恋情（3 个平台：weibo,toutiao,kuaishou，最高热度 —）
+- “西安城墙没有老砖”不实（3 个平台：baidu,douyin,toutiao，最高热度 —）
+- 古巴已进入备战状态（2 个平台：weibo,baidu，最高热度 —）
+- 幽门螺杆菌致癌量排第一（2 个平台：baidu,toutiao，最高热度 —）
 
 ## 各平台条数
 - bilibili：30 条
@@ -42,16 +42,16 @@
 - ithome：12 条
 
 ## AI 趋势模型 Top 10
-- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)（trendingScore 1224，image-text-to-text | likes 1946 | downloads 64525）
-- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)（trendingScore 971，image-text-to-text | likes 2790 | downloads 47052）
-- [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)（trendingScore 762，text-generation | likes 874 | downloads 9103）
-- [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)（trendingScore 713，text-generation | likes 1101 | downloads 18818）
-- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)（trendingScore 709，image-text-to-text | likes 5122 | downloads 210061）
-- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（trendingScore 692，image-text-to-text | likes 11746 | downloads 536454）
-- [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF)（trendingScore 574，image-text-to-text | likes 968 | downloads 3129709）
-- [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)（trendingScore 396，text-generation | likes 450 | downloads 5666）
-- [apple/FLiTo](https://huggingface.co/apple/FLiTo)（trendingScore 355，image-to-3d | likes 1032 | downloads 91089）
-- [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5)（trendingScore 349，image-to-video | likes 17306 | downloads 3746539）
+- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)（trendingScore 895，image-text-to-text | likes 2071 | downloads 74938）
+- [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)（trendingScore 820，text-generation | likes 984 | downloads 11852）
+- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)（trendingScore 772，image-text-to-text | likes 2873 | downloads 49818）
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（trendingScore 643，image-text-to-text | likes 11870 | downloads 552260）
+- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)（trendingScore 618，image-text-to-text | likes 5234 | downloads 222338）
+- [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)（trendingScore 582，text-generation | likes 1168 | downloads 20602）
+- [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)（trendingScore 474，text-generation | likes 558 | downloads 8989）
+- [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF)（trendingScore 416，image-text-to-text | likes 1037 | downloads 3483991）
+- [ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF)（trendingScore 369，image-text-to-text | likes 542 | downloads 944453）
+- [tencent/Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash)（trendingScore 358，image-text-to-text | likes 425 | downloads 4769）
 
 ## 最新论文
 - [WorldShop: Training-Free Scene Editing for Interactive World Models](https://arxiv.org/abs/2612.41455v1)（arXiv，2026-12-24T18:59:54Z）
